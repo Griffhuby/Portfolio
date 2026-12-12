@@ -180,6 +180,10 @@ body > footer {
     font-style: italic;
 }
 
+.italic-text {
+    font-style: italic;
+}
+
 #web-samples-main > #contact-info {
     grid-column: 1 / -1;
 }
