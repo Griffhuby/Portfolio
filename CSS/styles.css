@@ -1,0 +1,311 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Lora:ital,wght@0,400..700;1,400..700&family=Varela+Round&display=swap');
+
+body {
+    font-family: 'Jost', sans-serif;
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+
+#page-content {
+    display: grid;
+    gap: 0.75rem;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+}
+
+#resume-content,
+#web-samples-content,
+#other-samples-content {
+    display: grid;
+    gap: 0.75rem;
+    grid-template-columns: 1fr;
+}
+
+body > header {
+    font-family: 'Lora', serif;
+    display: grid;
+    justify-items: center;
+    text-align: center;
+    gap: 0.5rem;
+    grid-column: 1 / -1;
+    grid-row: 1;
+    background-color: rgb(216, 231, 238);
+}
+
+body > main {
+    grid-column: 1 / -1;
+}
+
+.nav-separator {
+    user-select: none;
+}
+
+.page-bar {
+    width: 100%;
+    height: 4px;
+    background-color: rgb(104, 167, 226);
+    grid-column: 1 / -1;
+}
+
+#web-samples-main {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 0.75rem;
+}
+
+#other-samples-main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+}
+
+#web-samples-main h2,
+#other-samples-main h2 {
+    text-align: center;
+}
+
+#hacker-section {
+    grid-column: 1 / -1;
+}
+
+#resume-sections {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 0.75rem;
+}
+
+#contact-line1, #location-line, #contact-line2, #contact-line3{
+    font-weight: 700;
+    margin: 0;
+}
+
+#qualifications-list,
+#hobbies-list,
+#education-list,
+#work-experience-list {
+    list-style-type: disc;}
+
+#team-image {
+    display: block;
+    margin: 0 auto;
+}
+
+#hobbies-list li {
+    font-family: inherit;
+    padding-bottom: 50px;
+}
+
+
+
+#resume-sections > section,
+#web-samples-main > section,
+#web-samples-main > #contact-info,
+#other-samples-main > section,
+#main-content > #about-me-section,
+#main-content > #map-section {
+    background-color: rgb(216, 231, 238);
+    border-radius: 0.75rem;
+    padding: 0.75rem;
+}
+
+#personal-information {
+    grid-column: 1 / span 2;
+}
+
+#work-experience {
+    grid-column: 2 / span 2;
+}
+
+#insult-generator,
+#youtube-price-section {
+    grid-column: 1 / span 2;
+}
+
+#image-optimizer,
+#math-questions-section {
+    grid-column: 3;
+}
+
+#movie-quiz-section {
+    grid-column: 1;
+}
+
+#sql-database-section {
+    grid-column: 2 / span 2;
+}
+
+#nscc-image {
+    display: block;
+    margin: 0 auto;
+    box-sizing: border-box;
+    border: 4px solid rgb(131, 184, 172);
+}
+
+main section {
+    min-width: 0;
+}
+
+main img {
+    max-width: 100%;
+    height: auto;
+}
+
+main figure {
+    margin: 0;
+}
+
+#web-samples-main figure,
+#other-samples-main figure {
+    text-align: center;
+}
+
+#web-samples-main img,
+#other-samples-main img {
+    display: block;
+    margin: 0 auto;
+    box-sizing: border-box;
+    border: 4px solid rgb(131, 184, 172);
+}
+
+body > footer {
+    background-color: rgb(216, 231, 238);
+    border-radius: 0.75rem;
+    padding: 0.75rem;
+}
+
+#contact-info {
+    font-style: italic;
+}
+
+#web-samples-main > #contact-info {
+    grid-column: 1 / -1;
+}
+
+#main-content {
+    display: grid;
+    column-gap: 0.75rem;
+    row-gap: 0;
+    grid-column: 1 / -1;
+    grid-row: 2 / -1;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+}
+
+#about-me-section {
+    justify-content: left;
+    min-width: 0;
+    grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start: 1;
+}
+
+#about-me-p1 {
+    font-size: 1.2rem;
+}
+
+#map-section {
+    justify-content: right;
+    min-width: 0;
+    grid-column: 3 / span 3;
+    grid-row: 1;
+}
+
+#map-section figure {
+    margin: 0;
+}
+
+#oregon-nova-scotia-image {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+}
+
+#contact-section-index {
+    display: grid;
+    align-content: start;
+    gap: 0.75rem;
+    grid-column: 1 / -1;
+    grid-row: 2 / span 2;
+    padding: 0.75rem;
+}
+
+#contact-section-index > #contact-info {
+    background-color: rgb(216, 231, 238);
+    border-radius: 0.75rem;
+    padding: 0.75rem;
+}
+
+.contact-phone {
+    white-space: nowrap;
+}
+
+
+#resume-content h1 {
+    font-family: 'Lora', serif;
+    justify-content: center;
+    justify-self: center;
+}
+
+@media (max-width: 700px) {
+    body {
+        width: 96%;
+    }
+
+    #page-content {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto;
+    }
+
+    #site-header,
+    #main-content {
+        grid-column: 1;
+    }
+
+    #main-content {
+        grid-row: 2;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto;
+        row-gap: 0.75rem;
+    }
+
+    #about-me-section {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    #about-me-p1 {
+        font-size: 1rem;
+    }
+
+    #map-section {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    #contact-section-index {
+        grid-column: 1;
+        grid-row: 3;
+    }
+
+    #resume-sections,
+    #web-samples-main,
+    #other-samples-main {
+        grid-column: 1;
+        grid-template-columns: 1fr;
+    }
+
+    #personal-information,
+    #work-experience {
+        grid-column: 1;
+    }
+
+    #web-samples-main > section {
+        grid-column: 1;
+    }
+
+    #hobbies-list li {
+        padding-bottom: 0.25rem;
+    }
+}
