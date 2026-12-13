@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!DOCTYPE html>
 <html lang="en">
     <head id="web-samples-head">
@@ -74,4 +75,82 @@
             </address>
         </main>
     </body>
+=======
+<!DOCTYPE html>
+<html lang="en">
+    <head id="web-samples-head">
+        <meta charset="UTF-8" id="web-samples-character-encoding">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" id="web-samples-viewport">
+        <title id="web-samples-title">Web Samples</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" id="web-samples-fontawesome-stylesheet">
+        <link rel="stylesheet" href="CSS/styles.css" id="web-samples-site-stylesheet">
+    </head>
+    <body id="web-samples-content">
+        <header id="web-samples-header">
+            <h1 id="web-samples-heading">Web Samples</h1>
+            <span id="navigation">
+                <a href="index.html" id="index-link">Home</a>
+                <span class="nav-separator" aria-hidden="true"> · </span>
+                <a href="resume.html" id="resume-link">Resume</a>
+                <span class="nav-separator" aria-hidden="true"> · </span>
+                <span id="web-samples-link">Web Samples</span>
+                <span class="nav-separator" aria-hidden="true"> · </span>
+                <a href="othersamples.html" id="other-samples-link">Other Samples</a>
+            </span>
+        </header>
+        <main id="web-samples-main">
+            <section id="insult-generator">
+                <h2><i class="fa-solid fa-dollar-sign" style="color: rgb(11, 89, 1);"></i><i class="fa-solid fa-exclamation" style="color: rgb(11, 89, 1);"></i><i class="fa-solid fa-hashtag" style="color: rgb(11, 89, 1);"></i><i class="fa-solid fa-at" style="color: rgb(11, 89, 1);"></i> Insult Generator</h2>
+                <p id="insult-generator-description">Here's one project I worked on recently which is an insult generator. Using Python, it concatenates several insults formed by adjectives and nouns stored in a list. It generates as many as the user desires. Complete with error checking and easily modifiable.</p>
+                <figure id="insult-generator-figure">
+                    <img id="insult-generator-image" src="images/InsultGenerator.webp" alt="Screenshot of the insult generator project" width="500">
+                    <figcaption id="insult-generator-caption"><span class="italic-text">Python <i class="fa-brands fa-python" style="color: rgb(255, 212, 59);"></i> output being displayed in VS Code</span></figcaption>
+                </figure>
+            </section>
+            <section id="image-optimizer">
+                <h2><i class="fa-solid fa-crop" style="color: rgb(11, 89, 1);"></i> AI-assisted image optimizer</h2>
+                <p id="image-optimizer-description">This is another small program we worked on where we went outside of the scope of what we know and used VS Code's Copilot to add a compressing tool to our image optimizer. It uses our API key to make requests to TinyPNG for compressing and changing the format of any image.</p>
+                <figure id="image-optimizer-figure">
+                    <img id="image-optimizer-image" src="images/output.webp" alt="Output from the image optimizer" width="500">
+                    <figcaption id="image-optimizer-caption"><span class="italic-text">Compressed image with doctests being run in VS Code using Python <i class="fa-brands fa-python" style="color: rgb(255, 212, 59);"></i></span></figcaption>
+                </figure>
+            </section>
+            <section id="movie-quiz-section">
+                <h2><i class="fa-solid fa-clapperboard" style="color: rgb(11, 89, 1);"></i> Movie Quiz</h2>
+                <p>This is a web project I worked on which is a basic quiz made using HTML. It has three questions based on movie history with unique pages depending on whether you answered correctly or not.</p>
+                <figure id="movie-quiz">
+                    <img id="movie-quiz-image" src="images/quiz.webp" alt="Screenshot of movie quiz" width="500">
+                    <figcaption><span class="italic-text">HTML <i class="fa-brands fa-html5" style="color: rgb(255, 149, 59);"></i> developed in VS Code displayed in browser</span></figcaption>
+                </figure>
+            </section>
+            <section id="sql-database-section">
+                <h2><i class="fa-solid fa-chart-simple" style="color: rgb(11, 89, 1);"></i> SQL Database</h2>
+                <p>This is a SQL database written by me used to make queries for my personal Steam games collection. You can sort by playtime, developer, cost, etc. It's interesting to look at and recall how much money has been spent versus how much time I got out of everything.</p>
+                <figure id="sql-database">
+                    <img id="sql-database-image" src="images/sql.webp" alt="Screenshot of my SQL database" width="500">
+                    <figcaption><span class="italic-text">SQL query being run in MySQL Workbench <i class="fa-solid fa-database" style="color: rgb(48, 146, 214);"></i></span></figcaption>
+                </figure>
+            </section>
+            <section id="youtube-price-section">
+                <h2><i class="fa-solid fa-money-check-dollar" style="color: rgb(11, 89, 1);"></i> Steam Price in YouTube</h2>
+                <p>This is a YouTube extension I made entirely using Google Gemini. Using a few prompts and screenshots of the console while in YouTube, I made an extension that shows the Steam price of a game that is being shown in a YouTube video. It also indicates if the game is currently on sale and is adjusted for local pricing.</p>
+                <figure id="youtube-price">
+                    <img id="youtube-price-image" src="images/youtube-price.webp" alt="Screenshot of YouTube displaying Steam pricing" width="500">
+                    <figcaption><span class="italic-text">Extension displayed in browser developed using Google Gemini <i class="fa-brands fa-google" style="color: rgb(48, 146, 214);"></i> and JavaScript <i class="fa-brands fa-square-js" style="color: rgb(214, 142, 48);"></i></span></figcaption>
+                </figure>
+            </section>
+            <section id="math-questions-section">
+                <h2><i class="fa-solid fa-square-root-variable" style="color: rgb(11, 89, 1);"></i> Math Questions Generator</h2>
+                <p>This program generates basic math questions using random numbers and operators for the user to answer. It provides feedback if the user is correct or incorrect and asks the user if they would like to try again.</p>
+                <figure id="math-questions">
+                    <img id="math-questions-image" src="images/mathQuestions.webp" alt="Image of math questions being generated and answered" width="500">
+                    <figcaption><span class="italic-text">Math questions being displayed in the VS Code terminal. The code is being developed in Python <i class="fa-brands fa-python" style="color: rgb(255, 212, 59);"></i></span></figcaption>
+                </figure>
+            </section>
+            <address id="contact-info">
+                <p><i class="fa-solid fa-envelope" style="color: rgb(11, 89, 1);"></i> Contact me: Griffennewby@gmail.com <span class="contact-phone">902-318-7300</span>, Truro, NS</p>
+            </address>
+        </main>
+    </body>
+>>>>>>> 09f7edd7b60ae6c7610b4fb07c9a27273475aa48
 </html>
