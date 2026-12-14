@@ -9,7 +9,7 @@ body {
 
 
 
-#page-content {
+#index-content {
     display: grid;
     gap: 0.75rem;
     grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
@@ -256,7 +256,7 @@ body > footer {
         width: 96%;
     }
 
-    #page-content {
+    #index-content {
         grid-template-columns: 1fr;
         grid-template-rows: auto auto;
     }
