@@ -41,7 +41,7 @@ body > main {
     grid-column: 1 / -1;
 }
 
-.nav-separator {
+.g-nav-separator {
     user-select: none;
 }
 
@@ -176,8 +176,12 @@ body > footer {
     font-style: italic;
 }
 
-.italic-text {
+.g-italic-text {
     font-style: italic;
+}
+
+.p-resume-bold-text {
+    font-weight: 700;
 }
 
 #web-samples-main > #contact-info {
@@ -229,7 +233,7 @@ body > footer {
     grid-row: 3;
 }
 
-.contact-phone {
+.g-contact-phone {
     white-space: nowrap;
 }
 
